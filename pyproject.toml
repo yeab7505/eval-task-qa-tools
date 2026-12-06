@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evalqa"
+version = "0.1.0"
+description = "Lint, cheat-trial and similarity checks for AI-agent evaluation tasks"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+readme = "README.md"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["evalqa"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
